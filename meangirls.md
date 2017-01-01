@@ -10,8 +10,8 @@ Two types of data-structures (Number-like and Set-like collections) are currentl
 
 ## Counters (Number-like)
 
-* GCounter (grow-only)
-* PNCounter (positive-negative)
+* `GCounter` (grow-only)
+* `PNCounter` (positive-negative)
 
 ## Collections (Set-like)
 
@@ -24,7 +24,7 @@ Two types of data-structures (Number-like and Set-like collections) are currentl
 * `ORSet` (observed-removed Set)
 * `MCSet` (max-change Set)
 
-# Examples
+# Examples (v0.2)
 
 ## GSet
 
